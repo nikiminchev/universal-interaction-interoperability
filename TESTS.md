@@ -1,6 +1,6 @@
 # Acceptance test register
 
-All tests are proposed. T001 is user-reported; independent reproduction and all other tests remain pending. Use synthetic data and authorized test environments.
+All tests are proposed. T001, T009 and T010 originate from user-reported observations. Independent reproduction and formal acceptance testing remain pending. Use synthetic data and authorized test environments.
 
 | ID | Scenario | Acceptance criterion |
 |---|---|---|
@@ -12,6 +12,23 @@ All tests are proposed. T001 is user-reported; independent reproduction and all 
 | UII-T006 | Unintended Space instead of Shift or Ctrl | Distinguish input sources where possible; provide alternative controls, recovery and protection from accidental irreversible actions. |
 | UII-T007 | Two or three interacting errors in one word | Test substitutions, omissions, insertions, spaces, modifier/layout errors and autocorrection combinations; clarify ambiguity; never silently alter secrets or commands. |
 | UII-T008 | Authenticate on another trusted device | Accessible explicit approval bound to the legitimate service and session; reject replay and unauthorized approval; support revocation and recovery. |
+| UII-T009 | Unintended input into independent interaction components | Input intended for one component must not activate or modify another independent component without explicit authorization. Test delayed responses, focus changes, concurrent selectors and input routing. Preserve intended input and provide recovery. |
+| UII-T010 | Inaccessible error reporting during communication failures | Provide accessible textual status and error information, identify affected items and known causes, explain blocked actions, preserve drafts and successful uploads, and support targeted retry or resume where technically possible. |
+
+## Observational evidence
+
+### UII-T009
+
+During a Zenodo submission, the Keywords and subjects and Languages selectors responded to the same keyword input.
+
+The technical cause remains unknown. Network latency was reported but has not been established as the cause.
+
+### UII-T010
+
+During a Zenodo submission, the Publish button was disabled. A screenshot showed one red upload progress bar among green bars.
+
+An incomplete or failed upload is suspected. The affected filename and the causal relationship with the disabled Publish button have not been independently verified.
+
 
 ## Coverage matrix
 

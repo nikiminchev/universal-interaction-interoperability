@@ -1,6 +1,6 @@
 # Universal Interaction Interoperability (UII)
 
-Version 0.1.0 — 2026-12-11
+Version 0.2.0 — 2026-12-12
 
 An independent research initiative for accessible, secure, error-tolerant interaction among humans, AI systems and machines.
 
