@@ -13,3 +13,5 @@ Related projects: Chat-first UI, AI-OS, AI-first-OS, Constitutional AI Platform 
 See [principles](PRINCIPLES.md), [tests](TESTS.md), [security](SECURITY.md), [accessibility](ACCESSIBILITY.md), [contributions](CONTRIBUTORS.md) and [licensing](LICENSE.md).
 
 Research proposal only: no implementation or independent validation is claimed.
+
+**If not me, who? If not today, when?**
