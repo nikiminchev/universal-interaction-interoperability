@@ -1,0 +1,12 @@
+# UII — Languages
+
+Translations of Universal Interaction Interoperability (UII) are published incrementally. The English source remains the reference for normative wording and status. Translations are AI-assisted drafts pending independent linguistic and technical review; publication does not constitute approval of a new standard.
+
+| Language | Overview | Principles | Status |
+|---|---|---|---|
+| English (en) | [README](../README.md) | [PRINCIPLES](../PRINCIPLES.md) | Source |
+| Български (bg) | [README](bg/README.md) | [PRINCIPLES](bg/PRINCIPLES.md) | Draft — review pending |
+
+Further prepared translations will be added in small batches as they are published: French, German, Spanish, Italian, Dutch, Portuguese, Polish, Romanian and Greek.
+
+Please submit pull requests for translation corrections, ambiguity, or recurring systemic interaction problems. Distinguish observation from verified cause and proposal from approved standard.
