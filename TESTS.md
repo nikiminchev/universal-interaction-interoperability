@@ -1,5 +1,9 @@
 # Acceptance test register
 
+## Call for contributions
+
+If you observe recurring systemic problems in operating systems or elsewhere — including applications, input methods, devices, accessibility tools, AI systems, or interactions between independent components — please submit a pull request describing your observations or proposing a reproducible test. Reports are welcome even when the underlying cause is unknown. Where possible, include the affected environment and versions, reproduction steps, expected and actual behavior, frequency, and non-sensitive evidence. Distinguish observations from verified causes; do not include real credentials or other sensitive data.
+
 All tests are proposed. T001, T009 and T010 originate from user-reported observations. Independent reproduction and formal acceptance testing remain pending. Use synthetic data and authorized test environments.
 
 | ID | Scenario | Acceptance criterion |
@@ -22,6 +26,15 @@ All tests are proposed. T001, T009 and T010 originate from user-reported observa
 During a Zenodo submission, the Keywords and subjects and Languages selectors responded to the same keyword input.
 
 The technical cause remains unknown. Network latency was reported but has not been established as the cause.
+
+#### Additional Android observation — 2026-12-29 (working proposal)
+
+User-reported observation: some input operations in Android add an unintended space. This may invalidate identifiers or passwords. The precise input operation, app, OS version, keyboard/autofill provider, frequency, and responsible component have not been independently established. This is distinct from the Zenodo selector observation above; a common cause is not established.
+
+Proposed extension to the acceptance criteria (not an approved standard amendment): preserve the intended input exactly across component boundaries, including intentional spaces. Identify and remedy the responsible component rather than compensating by changing the user interface or universally stripping spaces. Do not silently normalize secrets. If an interface component itself is shown to be the origin, repair the defect at its source, not by imposing a compensating UI redesign.
+
+Proposed investigation: compare manual input, suggestions/autocorrection, autofill, clipboard paste, and accessibility input paths individually where supported. Use synthetic values with and without leading, trailing, and internal spaces, and check each authorized boundary for insertions, omissions, substitutions, or unintended routing. Vary one component or configuration at a time; record versions, input method, expected and actual output, reproducibility, and evidence. Do not log real credentials. Retest the isolated component and end-to-end path after a verified fix. Pass criterion: zero unauthorized character changes in the defined test cases, while intended spaces are preserved. No device tests have yet been conducted for this observation; status: not tested.
+
 
 ### UII-T010
 
