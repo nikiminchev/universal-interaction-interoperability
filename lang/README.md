@@ -30,7 +30,12 @@ Translations of Universal Interaction Interoperability (UII) are published incre
 | Svenska (sv) | [README](sv/README.md) | [PRINCIPLES](sv/PRINCIPLES.md) | Draft — review pending |
 | Беларуская (be) | [README](be/README.md) | [PRINCIPLES](be/PRINCIPLES.md) | Draft — review pending |
 | Català (ca) | [README](ca/README.md) | [PRINCIPLES](ca/PRINCIPLES.md) | Draft — review pending |
+| Euskara (eu) | [README](eu/README.md) | [PRINCIPLES](eu/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Galego (gl) | [README](gl/README.md) | [PRINCIPLES](gl/PRINCIPLES.md) | Draft — review pending |
+| Cymraeg (cy) | [README](cy/README.md) | [PRINCIPLES](cy/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Gàidhlig (gd) | [README](gd/README.md) | [PRINCIPLES](gd/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Occitan (oc) | [README](oc/README.md) | [PRINCIPLES](oc/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
 
-Twenty-five translated language versions are published in total. Together with the English source, README.md and PRINCIPLES.md are available in all 24 official languages of the European Union and in Belarusian and Catalan. Additional languages are welcome. Where translated documentation is not available, refer to the English source.
+Thirty translated language versions are published in total (31/134 languages including the English source). Together with the English source, README.md and PRINCIPLES.md are available in all 24 official languages of the European Union and in Belarusian, Catalan, Basque, Galician, Welsh, Scottish Gaelic and Occitan. Additional languages are welcome. Where translated documentation is not available, refer to the English source.
 
 Please submit pull requests for translation corrections, ambiguity, or recurring systemic interaction problems. Distinguish observation from verified cause and proposal from approved standard.
