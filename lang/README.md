@@ -1,6 +1,6 @@
 # UII — Languages
 
-Translations of Universal Interaction Interoperability (UII) are published incrementally. The English source remains the reference for normative wording and status. Translations are AI-assisted drafts pending independent linguistic and technical review; publication does not constitute approval of a new standard.
+Translations of Universal Interaction Interoperability (UII) are published incrementally. The English source remains the reference for normative wording and status. Translations are machine translations generated with AI, pending independent linguistic and technical review; publication does not constitute approval of a new standard. Each translated file carries its own notice. High-quality human translations and corrections in any language are welcome via pull request.
 
 | Language | Overview | Principles | Status |
 |---|---|---|---|
