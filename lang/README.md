@@ -19,7 +19,9 @@ Translations of Universal Interaction Interoperability (UII) are published incre
 | Slovenčina (sk) | [README](sk/README.md) | [PRINCIPLES](sk/PRINCIPLES.md) | Draft — review pending |
 | Hrvatski (hr) | [README](hr/README.md) | [PRINCIPLES](hr/PRINCIPLES.md) | Draft — review pending |
 | Slovenščina (sl) | [README](sl/README.md) | [PRINCIPLES](sl/PRINCIPLES.md) | Draft — review pending |
+| Dansk (da) | [README](da/README.md) | [PRINCIPLES](da/PRINCIPLES.md) | Draft — review pending |
+| Eesti (et) | [README](et/README.md) | [PRINCIPLES](et/PRINCIPLES.md) | Draft — review pending |
 
-Fourteen translated language versions are published in total. Additional languages are welcome. Where translated documentation is not available, refer to the English source.
+Sixteen translated language versions are published in total. Additional languages are welcome. Where translated documentation is not available, refer to the English source.
 
 Please submit pull requests for translation corrections, ambiguity, or recurring systemic interaction problems. Distinguish observation from verified cause and proposal from approved standard.
