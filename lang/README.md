@@ -34,8 +34,9 @@ Translations of Universal Interaction Interoperability (UII) are published incre
 | Galego (gl) | [README](gl/README.md) | [PRINCIPLES](gl/PRINCIPLES.md) | Draft — review pending |
 | Cymraeg (cy) | [README](cy/README.md) | [PRINCIPLES](cy/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
 | Gàidhlig (gd) | [README](gd/README.md) | [PRINCIPLES](gd/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Brezhoneg (br) | [README](br/README.md) | [PRINCIPLES](br/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
 | Occitan (oc) | [README](oc/README.md) | [PRINCIPLES](oc/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
 
-Thirty translated language versions are published in total (31/134 languages including the English source). Together with the English source, README.md and PRINCIPLES.md are available in all 24 official languages of the European Union and in Belarusian, Catalan, Basque, Galician, Welsh, Scottish Gaelic and Occitan. Additional languages are welcome. Where translated documentation is not available, refer to the English source.
+Thirty-one translated language versions are published in total (32/134 languages including the English source). Together with the English source, README.md and PRINCIPLES.md are available in all 24 official languages of the European Union and in Belarusian, Catalan, Basque, Galician, Welsh, Scottish Gaelic, Breton and Occitan. Additional languages are welcome. Where translated documentation is not available, refer to the English source.
 
 Please submit pull requests for translation corrections, ambiguity, or recurring systemic interaction problems. Distinguish observation from verified cause and proposal from approved standard.
