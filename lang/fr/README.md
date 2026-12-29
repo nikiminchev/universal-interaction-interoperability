@@ -1,5 +1,7 @@
 # Interopérabilité universelle des interactions (UII)
 
+**Traduction automatique réalisée à l’aide de l’IA — non vérifiée de manière indépendante.** Toute traduction humaine de qualité ou correction est bienvenue par pull request. En cas d’ambiguïté, consulter l’original anglais ; la traduction ne modifie pas la norme.
+
 Version 0.2.0 — 2026-12-12
 
 Une initiative de recherche indépendante pour des interactions accessibles, sûres et tolérantes aux erreurs entre les êtres humains, les systèmes d'IA et les machines.
