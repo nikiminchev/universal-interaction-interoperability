@@ -67,7 +67,12 @@ Translations of Universal Interaction Interoperability (UII) are published incre
 | العربية (ar) | [README](ar/README.md) | [PRINCIPLES](ar/PRINCIPLES.md) | Draft — review pending |
 | Kiswahili (sw) | [README](sw/README.md) | [PRINCIPLES](sw/PRINCIPLES.md) | Draft — review pending |
 | Afrikaans (af) | [README](af/README.md) | [PRINCIPLES](af/PRINCIPLES.md) | Draft — review pending |
+| 한국어 (ko) | [README](ko/README.md) | [PRINCIPLES](ko/PRINCIPLES.md) | Draft — review pending |
+| Tiếng Việt (vi) | [README](vi/README.md) | [PRINCIPLES](vi/PRINCIPLES.md) | Draft — review pending |
+| ភាសាខ្មែរ (km) | [README](km/README.md) | [PRINCIPLES](km/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| ไทย (th) | [README](th/README.md) | [PRINCIPLES](th/PRINCIPLES.md) | Draft — review pending |
+| پښتو (ps) | [README](ps/README.md) | [PRINCIPLES](ps/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
 
-Sixty-two translated language versions are published in total (63/134 languages including the English source). Together with the English source, README.md and PRINCIPLES.md are available in all 24 official languages of the European Union and in Belarusian, Catalan, Basque, Galician, Welsh, Scottish Gaelic, Breton, Occitan, West Frisian, Low German, Upper Sorbian, Lower Sorbian, Kashubian, Russian, Ukrainian, Turkish, Serbian, Albanian, Luxembourgish, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada, Malayalam, Punjabi, Odia, Assamese, Nepali, Sanskrit, Sindhi, Maithili, Konkani, Arabic, Swahili and Afrikaans. Additional languages are welcome. Where translated documentation is not available, refer to the English source.
+Sixty-seven translated language versions are published in total (68/134 languages including the English source). Together with the English source, README.md and PRINCIPLES.md are available in all 24 official languages of the European Union and in Belarusian, Catalan, Basque, Galician, Welsh, Scottish Gaelic, Breton, Occitan, West Frisian, Low German, Upper Sorbian, Lower Sorbian, Kashubian, Russian, Ukrainian, Turkish, Serbian, Albanian, Luxembourgish, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada, Malayalam, Punjabi, Odia, Assamese, Nepali, Sanskrit, Sindhi, Maithili, Konkani, Arabic, Swahili, Afrikaans, Korean, Vietnamese, Khmer, Thai and Pashto. Additional languages are welcome. Where translated documentation is not available, refer to the English source.
 
 Please submit pull requests for translation corrections, ambiguity, or recurring systemic interaction problems. Distinguish observation from verified cause and proposal from approved standard.
