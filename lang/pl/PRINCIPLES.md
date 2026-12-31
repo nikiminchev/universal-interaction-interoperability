@@ -1,6 +1,6 @@
 # Zasady architektoniczne
 
-**Tłumaczenie maszynowe z wykorzystaniem AI — bez niezależnej weryfikacji.** Każde wysokiej jakości tłumaczenie wykonane przez człowieka lub poprawka są mile widziane w formie pull request. W razie niejasności należy odwołać się do angielskiego oryginału; tłumaczenie nie zmienia standardu.
+**Tłumaczenie maszynowe z wykorzystaniem AI — bez niezależnej weryfikacji.** Każde wysokiej jakości tłumaczenie wykonane przez człowieka lub poprawka są mile widziane w formie pull request. W razie niejasności należy odwołać się do [angielskiego oryginału](../../PRINCIPLES.md); tłumaczenie nie zmienia standardu.
 
 1. Uniwersalność domyślna, a nie wymagająca wyraźnego przewidzenia.
 2. Niezależność od systemów operacyjnych, środowisk graficznych pulpitu, menedżerów okien, metod wprowadzania danych, urządzeń i protokołów komunikacyjnych.
@@ -19,9 +19,9 @@
 
 System, który ukrył wiedzę przed użytkownikiem, nie jest uznawany za system wspierający ten standard.
 
-Oryginalne zatwierdzone sformułowanie bułgarskie:
+Tekst źródłowy w języku angielskim:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Zasada dynamicznej harmonii
 

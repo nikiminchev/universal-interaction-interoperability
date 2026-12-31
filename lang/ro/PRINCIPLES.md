@@ -1,6 +1,6 @@
 # Principii arhitecturale
 
-**Traducere automată cu ajutorul IA — fără verificare independentă.** Orice traducere umană de calitate sau corectură este binevenită printr-un pull request. În caz de ambiguitate, consultați originalul în limba engleză; traducerea nu modifică standardul.
+**Traducere automată cu ajutorul IA — fără verificare independentă.** Orice traducere umană de calitate sau corectură este binevenită printr-un pull request. În caz de ambiguitate, consultați [originalul în limba engleză](../../PRINCIPLES.md); traducerea nu modifică standardul.
 
 1. Universalitate în mod implicit, nu doar prin prevederi explicite.
 2. Independență față de sisteme de operare, medii desktop, manageri de ferestre, metode de introducere a datelor, dispozitive și protocoale de comunicații.
@@ -19,9 +19,9 @@
 
 Un sistem care a ascuns cunoștințe utilizatorului nu este acceptat ca sistem care susține acest standard.
 
-Formularea bulgară originală aprobată:
+Text de referință în limba engleză:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Principiul armoniei dinamice
 

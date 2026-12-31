@@ -1,6 +1,6 @@
 # Architekturprinzipien
 
-**Maschinelle Übersetzung mit KI — nicht unabhängig geprüft.** Jede hochwertige menschliche Übersetzung oder Korrektur ist per Pull Request willkommen. Bei Unklarheiten ist das englische Original heranzuziehen; die Übersetzung ändert den Standard nicht.
+**Maschinelle Übersetzung mit KI — nicht unabhängig geprüft.** Jede hochwertige menschliche Übersetzung oder Korrektur ist per Pull Request willkommen. Bei Unklarheiten ist [das englische Original](../../PRINCIPLES.md) heranzuziehen; die Übersetzung ändert den Standard nicht.
 
 1. Universalität als Standard, nicht erst durch ausdrückliche Vorkehrungen.
 2. Unabhängigkeit von Betriebssystemen, Desktopumgebungen, Fenstermanagern, Eingabemethoden, Geräten und Kommunikationsprotokollen.
@@ -19,9 +19,9 @@
 
 Ein System, das dem Nutzer Wissen vorenthalten hat, wird nicht als diesen Standard unterstützend anerkannt.
 
-Ursprüngliche genehmigte bulgarische Formulierung:
+Englischer Referenztext:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Prinzip der dynamischen Harmonie
 

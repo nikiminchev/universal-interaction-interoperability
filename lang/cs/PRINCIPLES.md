@@ -1,6 +1,6 @@
 # Architektonické principy
 
-**Strojový překlad vytvořený pomocí AI — bez nezávislého ověření.** Kvalitní lidské překlady a opravy jsou vítány prostřednictvím pull requestu. V případě nejasností se řiďte anglickým originálem; překlad standard nemění.
+**Strojový překlad vytvořený pomocí AI — bez nezávislého ověření.** Kvalitní lidské překlady a opravy jsou vítány prostřednictvím pull requestu. V případě nejasností se řiďte [anglickým originálem](../../PRINCIPLES.md); překlad standard nemění.
 
 1. Univerzálnost ve výchozím nastavení, nikoli až na základě výslovného opatření.
 2. Nezávislost na operačních systémech, prostředích pracovní plochy, správcích oken, metodách zadávání, zařízeních a komunikačních protokolech.
@@ -19,9 +19,9 @@
 
 Systém, který před uživatelem zatajil znalosti, se nepovažuje za systém podporující tento standard.
 
-Původní schválené bulharské znění:
+Anglický referenční text:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Princip dynamické harmonie
 

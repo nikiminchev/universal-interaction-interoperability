@@ -19,9 +19,9 @@
 
 Ni dderbynnir bod system sydd wedi celu gwybodaeth oddi wrth y defnyddiwr yn cefnogi'r safon hon.
 
-Geiriad Bwlgareg gwreiddiol a gymeradwywyd:
+Testun cyfeirio Saesneg:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Egwyddor cytgord deinamig
 

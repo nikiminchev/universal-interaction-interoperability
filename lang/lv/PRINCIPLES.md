@@ -1,6 +1,6 @@
 # Arhitektūras principi
 
-**Ar mākslīgā intelekta palīdzību veikts mašīntulkojums — nav neatkarīgi pārbaudīts.** Kvalitatīvi cilvēku tulkojumi un labojumi ir gaidīti, iesniedzot pull request. Neskaidrību gadījumā izmantojiet angļu valodas oriģinālu; tulkojums nemaina standartu.
+**Ar mākslīgā intelekta palīdzību veikts mašīntulkojums — nav neatkarīgi pārbaudīts.** Kvalitatīvi cilvēku tulkojumi un labojumi ir gaidīti, iesniedzot pull request. Neskaidrību gadījumā izmantojiet [angļu valodas oriģinālu](../../PRINCIPLES.md); tulkojums nemaina standartu.
 
 1. Universalitāte pēc noklusējuma, nevis tikai ar īpaši paredzētiem pasākumiem.
 2. Neatkarība no operētājsistēmām, darbvirsmas vidēm, logu pārvaldniekiem, ievades metodēm, ierīcēm un sakaru protokoliem.
@@ -19,9 +19,9 @@
 
 Sistēma, kura ir slēpusi zināšanas no lietotāja, netiek atzīta par sistēmu, kas atbalsta šo standartu.
 
-Apstiprinātais oriģinālais formulējums bulgāru valodā:
+Atsauces teksts angļu valodā:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Dinamiskās harmonijas princips
 

@@ -1,6 +1,6 @@
 # Arkitektoniske principper
 
-**Maskinoversættelse ved hjælp af AI — ikke uafhængigt verificeret.** Menneskelige oversættelser og rettelser af høj kvalitet er velkomne via en pull request. Ved tvivl henvises til den engelske original; oversættelsen ændrer ikke standarden.
+**Maskinoversættelse ved hjælp af AI — ikke uafhængigt verificeret.** Menneskelige oversættelser og rettelser af høj kvalitet er velkomne via en pull request. Ved tvivl henvises til [den engelske original](../../PRINCIPLES.md); oversættelsen ændrer ikke standarden.
 
 1. Universalitet som standard, frem for ved særskilte, udtrykkelige foranstaltninger.
 2. Uafhængighed af operativsystemer, skrivebordsmiljøer, vindueshåndteringsprogrammer, inputmetoder, enheder og kommunikationsprotokoller.
@@ -19,9 +19,9 @@
 
 Et system, der har skjult viden for brugeren, anerkendes ikke som et system, der understøtter denne standard.
 
-Oprindelig godkendt bulgarsk formulering:
+Engelsk referencetekst:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Princippet om dynamisk harmoni
 

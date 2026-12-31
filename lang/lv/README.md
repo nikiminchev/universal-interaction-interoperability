@@ -1,6 +1,6 @@
 # Universālā mijiedarbības sadarbspēja (UII)
 
-**Ar mākslīgā intelekta palīdzību veikts mašīntulkojums — nav neatkarīgi pārbaudīts.** Kvalitatīvi cilvēku tulkojumi un labojumi ir gaidīti, iesniedzot pull request. Neskaidrību gadījumā izmantojiet angļu valodas oriģinālu; tulkojums nemaina standartu.
+**Ar mākslīgā intelekta palīdzību veikts mašīntulkojums — nav neatkarīgi pārbaudīts.** Kvalitatīvi cilvēku tulkojumi un labojumi ir gaidīti, iesniedzot pull request. Neskaidrību gadījumā izmantojiet [angļu valodas oriģinālu](../../README.md); tulkojums nemaina standartu.
 
 Versija 0.2.0 — 2026-12-12
 

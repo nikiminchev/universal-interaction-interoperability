@@ -1,6 +1,6 @@
 # Vuorovaikutuksen universaali yhteentoimivuus (UII)
 
-**Tekoälyn avulla tuotettu konekäännös — ei riippumattomasti tarkastettu.** Laadukkaat ihmisten tekemät käännökset ja korjaukset ovat tervetulleita pull requestin kautta. Epäselvissä tapauksissa katso englanninkielistä alkuperäistekstiä; käännös ei muuta standardia.
+**Tekoälyn avulla tuotettu konekäännös — ei riippumattomasti tarkastettu.** Laadukkaat ihmisten tekemät käännökset ja korjaukset ovat tervetulleita pull requestin kautta. Epäselvissä tapauksissa katso [englanninkielistä alkuperäistekstiä](../../README.md); käännös ei muuta standardia.
 
 Versio 0.2.0 — 2026-12-12
 

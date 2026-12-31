@@ -1,6 +1,6 @@
 # Interoperabbiltà universali tal-interazzjoni (UII)
 
-**Traduzzjoni awtomatika magħmula bl-għajnuna tal-intelliġenza artifiċjali — mingħajr verifika indipendenti.** Traduzzjonijiet umani ta’ kwalità għolja u korrezzjonijiet huma milqugħa permezz ta’ pull request. Hija meħtieġa b’mod partikolari reviżjoni minn kelliema nattivi. F’każ ta’ ambigwità, irreferi għat-test oriġinali bl-Ingliż; it-traduzzjoni ma tbiddilx l-istandard.
+**Traduzzjoni awtomatika magħmula bl-għajnuna tal-intelliġenza artifiċjali — mingħajr verifika indipendenti.** Traduzzjonijiet umani ta’ kwalità għolja u korrezzjonijiet huma milqugħa permezz ta’ pull request. Hija meħtieġa b’mod partikolari reviżjoni minn kelliema nattivi. F’każ ta’ ambigwità, irreferi [għat-test oriġinali bl-Ingliż](../../README.md); it-traduzzjoni ma tbiddilx l-istandard.
 
 Verżjoni 0.2.0 — 2026-12-12
 

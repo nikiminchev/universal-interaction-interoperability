@@ -1,6 +1,6 @@
 # Az interakció univerzális interoperabilitása (UII)
 
-**Mesterséges intelligenciával készült gépi fordítás — független ellenőrzés nélkül.** A jó minőségű emberi fordításokat és javításokat pull request formájában szívesen fogadjuk. Kétértelműség esetén az angol eredeti szöveg az irányadó; a fordítás nem módosítja a szabványt.
+**Mesterséges intelligenciával készült gépi fordítás — független ellenőrzés nélkül.** A jó minőségű emberi fordításokat és javításokat pull request formájában szívesen fogadjuk. Kétértelműség esetén [az angol eredeti szöveg](../../README.md) az irányadó; a fordítás nem módosítja a szabványt.
 
 Verzió 0.2.0 — 2026-12-12
 

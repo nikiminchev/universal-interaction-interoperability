@@ -1,6 +1,6 @@
 # Principes architecturaux
 
-**Traduction automatique réalisée à l’aide de l’IA — non vérifiée de manière indépendante.** Toute traduction humaine de qualité ou correction est bienvenue par pull request. En cas d’ambiguïté, consulter l’original anglais ; la traduction ne modifie pas la norme.
+**Traduction automatique réalisée à l’aide de l’IA — non vérifiée de manière indépendante.** Toute traduction humaine de qualité ou correction est bienvenue par pull request. En cas d’ambiguïté, consulter [l’original anglais](../../PRINCIPLES.md) ; la traduction ne modifie pas la norme.
 
 1. Universalité par défaut plutôt que par disposition explicite.
 2. Indépendance vis-à-vis des systèmes d'exploitation, des environnements de bureau, des gestionnaires de fenêtres, des méthodes de saisie, des appareils et des protocoles de communication.
@@ -19,9 +19,9 @@
 
 Un système qui a dissimulé des connaissances à l'utilisateur n'est pas considéré comme prenant en charge cette norme.
 
-Formulation bulgare originale approuvée :
+Texte anglais de référence :
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Principe d'harmonie dynamique
 

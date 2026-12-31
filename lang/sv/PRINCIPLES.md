@@ -1,6 +1,6 @@
 # Arkitekturprinciper
 
-**Maskinöversättning framtagen med hjälp av AI — inte oberoende granskad.** Mänskliga översättningar och rättelser av hög kvalitet välkomnas via en pull request. Vid oklarheter, se det engelska originalet; översättningen ändrar inte standarden.
+**Maskinöversättning framtagen med hjälp av AI — inte oberoende granskad.** Mänskliga översättningar och rättelser av hög kvalitet välkomnas via en pull request. Vid oklarheter, se [det engelska originalet](../../PRINCIPLES.md); översättningen ändrar inte standarden.
 
 1. Universalitet som standard, snarare än genom uttryckliga särskilda åtgärder.
 2. Oberoende av operativsystem, skrivbordsmiljöer, fönsterhanterare, inmatningsmetoder, enheter och kommunikationsprotokoll.
@@ -19,9 +19,9 @@
 
 Ett system som har dolt kunskap för användaren godtas inte som ett system som stöder denna standard.
 
-Den ursprungliga godkända bulgariska formuleringen:
+Engelsk referenstext:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Principen om dynamisk harmoni
 

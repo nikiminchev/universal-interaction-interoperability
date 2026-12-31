@@ -19,9 +19,9 @@
 
 Cha ghabhar ri siostam a tha air eòlas fhalach bhon neach-cleachdaidh mar shiostam a tha a' toirt taic don inbhe seo.
 
-Am briathrachas tùsail ann am Bulgàiris a chaidh aontachadh:
+Teacsa iomraidh sa Bheurla:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Prionnsabal a' cho-sheirm dhinamach
 

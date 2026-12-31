@@ -1,6 +1,6 @@
 # Uniwersalna interoperacyjność interakcji (UII)
 
-**Tłumaczenie maszynowe z wykorzystaniem AI — bez niezależnej weryfikacji.** Każde wysokiej jakości tłumaczenie wykonane przez człowieka lub poprawka są mile widziane w formie pull request. W razie niejasności należy odwołać się do angielskiego oryginału; tłumaczenie nie zmienia standardu.
+**Tłumaczenie maszynowe z wykorzystaniem AI — bez niezależnej weryfikacji.** Każde wysokiej jakości tłumaczenie wykonane przez człowieka lub poprawka są mile widziane w formie pull request. W razie niejasności należy odwołać się do [angielskiego oryginału](../../README.md); tłumaczenie nie zmienia standardu.
 
 Wersja 0.2.0 — 2026-12-12
 

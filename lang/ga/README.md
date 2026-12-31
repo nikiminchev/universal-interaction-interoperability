@@ -1,6 +1,6 @@
 # Idir-inoibritheacht uilíoch na hidirghníomhaíochta (UII)
 
-**Meaisínaistriúchán arna dhéanamh le cabhair na hintleachta saorga — gan fíorú neamhspleách.** Cuirtear fáilte roimh aistriúcháin dhaonna ar ardchaighdeán agus roimh cheartúcháin trí pull request (iarratas tarraingthe). Tá gá ar leith le hathbhreithniú ón gcainteoir dúchais. Má bhíonn débhríocht ann, féach ar an mbunleagan Béarla; ní athraíonn an t-aistriúchán an caighdeán.
+**Meaisínaistriúchán arna dhéanamh le cabhair na hintleachta saorga — gan fíorú neamhspleách.** Cuirtear fáilte roimh aistriúcháin dhaonna ar ardchaighdeán agus roimh cheartúcháin trí pull request (iarratas tarraingthe). Tá gá ar leith le hathbhreithniú ón gcainteoir dúchais. Má bhíonn débhríocht ann, féach ar [an mbunleagan Béarla](../../README.md); ní athraíonn an t-aistriúchán an caighdeán.
 
 Leagan 0.2.0 — 2026-12-12
 

@@ -1,6 +1,6 @@
 # Arkkitehtuuriperiaatteet
 
-**Tekoälyn avulla tuotettu konekäännös — ei riippumattomasti tarkastettu.** Laadukkaat ihmisten tekemät käännökset ja korjaukset ovat tervetulleita pull requestin kautta. Epäselvissä tapauksissa katso englanninkielistä alkuperäistekstiä; käännös ei muuta standardia.
+**Tekoälyn avulla tuotettu konekäännös — ei riippumattomasti tarkastettu.** Laadukkaat ihmisten tekemät käännökset ja korjaukset ovat tervetulleita pull requestin kautta. Epäselvissä tapauksissa katso [englanninkielistä alkuperäistekstiä](../../PRINCIPLES.md); käännös ei muuta standardia.
 
 1. Universaalisuus oletusarvoisesti, ei vasta nimenomaisten järjestelyjen perusteella.
 2. Riippumattomuus käyttöjärjestelmistä, työpöytäympäristöistä, ikkunanhallintaohjelmista, syöttömenetelmistä, laitteista ja viestintäprotokollista.
@@ -19,9 +19,9 @@
 
 Järjestelmää, joka on salannut tietoa käyttäjältä, ei hyväksytä tätä standardia tukevaksi järjestelmäksi.
 
-Alkuperäinen hyväksytty bulgariankielinen muotoilu:
+Englanninkielinen lähdeteksti:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Dynaamisen harmonian periaate
 

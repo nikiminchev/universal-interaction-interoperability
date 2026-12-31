@@ -1,6 +1,6 @@
 # Arhitekturna načela
 
-**Strojni prevod, izdelan s pomočjo umetne inteligence — brez neodvisnega preverjanja.** Kakovostni človeški prevodi in popravki so dobrodošli prek pull requesta. Ob nejasnostih glejte angleški izvirnik; prevod ne spreminja standarda.
+**Strojni prevod, izdelan s pomočjo umetne inteligence — brez neodvisnega preverjanja.** Kakovostni človeški prevodi in popravki so dobrodošli prek pull requesta. Ob nejasnostih glejte [angleški izvirnik](../../PRINCIPLES.md); prevod ne spreminja standarda.
 
 1. Univerzalnost privzeto, ne šele na podlagi izrecne določbe.
 2. Neodvisnost od operacijskih sistemov, namiznih okolij, upravljalnikov oken, načinov vnosa, naprav in komunikacijskih protokolov.
@@ -19,9 +19,9 @@
 
 Sistem, ki je uporabniku prikril znanje, ni sprejet kot sistem, ki podpira ta standard.
 
-Izvirna odobrena bolgarska formulacija:
+Referenčno besedilo v angleščini:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Načelo dinamične harmonije
 

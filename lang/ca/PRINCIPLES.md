@@ -18,9 +18,9 @@
 
 No s'accepta que un sistema que hagi ocultat coneixements a l'usuari sigui compatible amb aquest estàndard.
 
-Formulació original aprovada en búlgar:
+Text de referència en anglès:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Principi de l'harmonia dinàmica
 

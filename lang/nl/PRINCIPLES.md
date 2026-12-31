@@ -1,6 +1,6 @@
 # Architectuurprincipes
 
-**Machinevertaling met AI — niet onafhankelijk gecontroleerd.** Elke hoogwaardige menselijke vertaling of correctie is welkom via een pull request. Raadpleeg bij onduidelijkheid het Engelse origineel; de vertaling wijzigt de standaard niet.
+**Machinevertaling met AI — niet onafhankelijk gecontroleerd.** Elke hoogwaardige menselijke vertaling of correctie is welkom via een pull request. Raadpleeg bij onduidelijkheid [het Engelse origineel](../../PRINCIPLES.md); de vertaling wijzigt de standaard niet.
 
 1. Universaliteit als standaard, in plaats van door expliciete voorzieningen.
 2. Onafhankelijkheid van besturingssystemen, desktopomgevingen, vensterbeheerders, invoermethoden, apparaten en communicatieprotocollen.
@@ -19,9 +19,9 @@
 
 Een systeem dat kennis voor de gebruiker heeft verborgen, wordt niet aanvaard als een systeem dat deze standaard ondersteunt.
 
-Oorspronkelijke goedgekeurde Bulgaarse formulering:
+Engelse referentietekst:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Principe van dynamische harmonie
 

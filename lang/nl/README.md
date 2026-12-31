@@ -1,6 +1,6 @@
 # Universele interoperabiliteit van interactie (UII)
 
-**Machinevertaling met AI — niet onafhankelijk gecontroleerd.** Elke hoogwaardige menselijke vertaling of correctie is welkom via een pull request. Raadpleeg bij onduidelijkheid het Engelse origineel; de vertaling wijzigt de standaard niet.
+**Machinevertaling met AI — niet onafhankelijk gecontroleerd.** Elke hoogwaardige menselijke vertaling of correctie is welkom via een pull request. Raadpleeg bij onduidelijkheid [het Engelse origineel](../../README.md); de vertaling wijzigt de standaard niet.
 
 Versie 0.2.0 — 2026-12-12
 

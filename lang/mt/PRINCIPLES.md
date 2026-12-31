@@ -1,6 +1,6 @@
 # Prinċipji arkitettoniċi
 
-**Traduzzjoni awtomatika magħmula bl-għajnuna tal-intelliġenza artifiċjali — mingħajr verifika indipendenti.** Traduzzjonijiet umani ta’ kwalità għolja u korrezzjonijiet huma milqugħa permezz ta’ pull request. Hija meħtieġa b’mod partikolari reviżjoni minn kelliema nattivi. F’każ ta’ ambigwità, irreferi għat-test oriġinali bl-Ingliż; it-traduzzjoni ma tbiddilx l-istandard.
+**Traduzzjoni awtomatika magħmula bl-għajnuna tal-intelliġenza artifiċjali — mingħajr verifika indipendenti.** Traduzzjonijiet umani ta’ kwalità għolja u korrezzjonijiet huma milqugħa permezz ta’ pull request. Hija meħtieġa b’mod partikolari reviżjoni minn kelliema nattivi. F’każ ta’ ambigwità, irreferi [għat-test oriġinali bl-Ingliż](../../PRINCIPLES.md); it-traduzzjoni ma tbiddilx l-istandard.
 
 1. Universalità b’mod awtomatiku, mhux biss permezz ta’ dispożizzjoni espliċita.
 2. Indipendenza mis-sistemi operattivi, l-ambjenti tad-desktop, il-maniġers tat-twieqi, il-metodi ta’ input, l-apparati u l-protokolli ta’ komunikazzjoni.
@@ -19,9 +19,9 @@
 
 Sistema li tkun ħbiet għarfien mill-utent ma tiġix aċċettata bħala sistema li tappoġġja dan l-istandard.
 
-Il-formulazzjoni oriġinali approvata bil-Bulgaru:
+Test ta’ referenza bl-Ingliż:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Prinċipju tal-armonija dinamika
 

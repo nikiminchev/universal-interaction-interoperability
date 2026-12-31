@@ -1,6 +1,6 @@
 # Architekturális alapelvek
 
-**Mesterséges intelligenciával készült gépi fordítás — független ellenőrzés nélkül.** A jó minőségű emberi fordításokat és javításokat pull request formájában szívesen fogadjuk. Kétértelműség esetén az angol eredeti szöveg az irányadó; a fordítás nem módosítja a szabványt.
+**Mesterséges intelligenciával készült gépi fordítás — független ellenőrzés nélkül.** A jó minőségű emberi fordításokat és javításokat pull request formájában szívesen fogadjuk. Kétértelműség esetén [az angol eredeti szöveg](../../PRINCIPLES.md) az irányadó; a fordítás nem módosítja a szabványt.
 
 1. Univerzalitás alapértelmezés szerint, nem csupán külön, kifejezett rendelkezés alapján.
 2. Függetlenség az operációs rendszerektől, asztali környezetektől, ablakkezelőktől, beviteli módoktól, eszközöktől és kommunikációs protokolloktól.
@@ -19,9 +19,9 @@
 
 Az a rendszer, amely tudást titkolt el a felhasználó elől, nem fogadható el e szabványt támogató rendszerként.
 
-Az eredeti, jóváhagyott bolgár megfogalmazás:
+Angol nyelvű referenciaszöveg:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## A dinamikus harmónia elve
 

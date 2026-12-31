@@ -1,6 +1,6 @@
 # Univerzalna interoperabilnost interakcij (UII)
 
-**Strojni prevod, izdelan s pomočjo umetne inteligence — brez neodvisnega preverjanja.** Kakovostni človeški prevodi in popravki so dobrodošli prek pull requesta. Ob nejasnostih glejte angleški izvirnik; prevod ne spreminja standarda.
+**Strojni prevod, izdelan s pomočjo umetne inteligence — brez neodvisnega preverjanja.** Kakovostni človeški prevodi in popravki so dobrodošli prek pull requesta. Ob nejasnostih glejte [angleški izvirnik](../../README.md); prevod ne spreminja standarda.
 
 Različica 0.2.0 — 2026-12-12
 

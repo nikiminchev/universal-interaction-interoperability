@@ -1,6 +1,6 @@
 # Interoperabilità universale dell'interazione (UII)
 
-**Traduzione automatica mediante IA — non verificata in modo indipendente.** Ogni traduzione umana di qualità o correzione è benvenuta tramite pull request. In caso di ambiguità, consultare l’originale inglese; la traduzione non modifica lo standard.
+**Traduzione automatica mediante IA — non verificata in modo indipendente.** Ogni traduzione umana di qualità o correzione è benvenuta tramite pull request. In caso di ambiguità, consultare [l’originale inglese](../../README.md); la traduzione non modifica lo standard.
 
 Versione 0.2.0 — 2026-12-12
 

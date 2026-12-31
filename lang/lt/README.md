@@ -1,6 +1,6 @@
 # Universalusis sąveikos suderinamumas (UII)
 
-**Dirbtinio intelekto (DI) sukurtas mašininis vertimas — nepriklausomai nepatikrintas.** Kokybiški žmonių vertimai ir pataisymai laukiami pateikiant pull request. Kilus neaiškumų, vadovaukitės anglišku originalu; vertimas standarto nekeičia.
+**Dirbtinio intelekto (DI) sukurtas mašininis vertimas — nepriklausomai nepatikrintas.** Kokybiški žmonių vertimai ir pataisymai laukiami pateikiant pull request. Kilus neaiškumų, vadovaukitės [anglišku originalu](../../README.md); vertimas standarto nekeičia.
 
 Versija 0.2.0 — 2026-12-12
 

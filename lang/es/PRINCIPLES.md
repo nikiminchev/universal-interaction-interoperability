@@ -1,6 +1,6 @@
 # Principios arquitectónicos
 
-**Traducción automática mediante IA — sin revisión independiente.** Toda traducción humana de calidad o corrección es bienvenida mediante una pull request. En caso de ambigüedad, consúltese el original en inglés; la traducción no modifica la norma.
+**Traducción automática mediante IA — sin revisión independiente.** Toda traducción humana de calidad o corrección es bienvenida mediante una pull request. En caso de ambigüedad, consúltese [el original en inglés](../../PRINCIPLES.md); la traducción no modifica la norma.
 
 1. Universalidad por defecto, no mediante previsión expresa.
 2. Independencia respecto de los sistemas operativos, los entornos de escritorio, los gestores de ventanas, los métodos de entrada, los dispositivos y los protocolos de comunicación.
@@ -19,9 +19,9 @@
 
 No se acepta como compatible con esta norma un sistema que haya ocultado conocimientos al usuario.
 
-Formulación búlgara original aprobada:
+Texto de referencia en inglés:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Principio de armonía dinámica
 

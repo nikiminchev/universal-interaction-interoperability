@@ -1,6 +1,6 @@
 # Universell interoperabilitet för interaktion (UII)
 
-**Maskinöversättning framtagen med hjälp av AI — inte oberoende granskad.** Mänskliga översättningar och rättelser av hög kvalitet välkomnas via en pull request. Vid oklarheter, se det engelska originalet; översättningen ändrar inte standarden.
+**Maskinöversättning framtagen med hjälp av AI — inte oberoende granskad.** Mänskliga översättningar och rättelser av hög kvalitet välkomnas via en pull request. Vid oklarheter, se [det engelska originalet](../../README.md); översättningen ändrar inte standarden.
 
 Version 0.2.0 — 2026-12-12
 

@@ -1,6 +1,6 @@
 # Architektūriniai principai
 
-**Dirbtinio intelekto (DI) sukurtas mašininis vertimas — nepriklausomai nepatikrintas.** Kokybiški žmonių vertimai ir pataisymai laukiami pateikiant pull request. Kilus neaiškumų, vadovaukitės anglišku originalu; vertimas standarto nekeičia.
+**Dirbtinio intelekto (DI) sukurtas mašininis vertimas — nepriklausomai nepatikrintas.** Kokybiški žmonių vertimai ir pataisymai laukiami pateikiant pull request. Kilus neaiškumų, vadovaukitės [anglišku originalu](../../PRINCIPLES.md); vertimas standarto nekeičia.
 
 1. Universalumas pagal numatytąją nuostatą, o ne tik esant aiškiai išreikštai specialiai nuostatai.
 2. Nepriklausomumas nuo operacinių sistemų, darbalaukio aplinkų, langų tvarkyklių, įvesties metodų, įrenginių ir ryšio protokolų.
@@ -19,9 +19,9 @@
 
 Sistema, kuri nuslėpė žinias nuo naudotojo, nepripažįstama šį standartą palaikančia sistema.
 
-Originali patvirtinta bulgariška formuluotė:
+Referencinis tekstas anglų kalba:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Dinaminės harmonijos principas
 

@@ -19,9 +19,9 @@
 
 Erabiltzaileari ezagutza ezkutatu dion sistema bat ez da estandar hau betetzen duen sistematzat onartzen.
 
-Onartutako jatorrizko formulazioa bulgarieraz:
+Ingelesezko erreferentzia-testua:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Harmonia dinamikoaren printzipioa
 

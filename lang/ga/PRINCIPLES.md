@@ -1,6 +1,6 @@
 # Prionsabail ailtireachta
 
-**Meaisínaistriúchán arna dhéanamh le cabhair na hintleachta saorga — gan fíorú neamhspleách.** Cuirtear fáilte roimh aistriúcháin dhaonna ar ardchaighdeán agus roimh cheartúcháin trí pull request (iarratas tarraingthe). Tá gá ar leith le hathbhreithniú ón gcainteoir dúchais. Má bhíonn débhríocht ann, féach ar an mbunleagan Béarla; ní athraíonn an t-aistriúchán an caighdeán.
+**Meaisínaistriúchán arna dhéanamh le cabhair na hintleachta saorga — gan fíorú neamhspleách.** Cuirtear fáilte roimh aistriúcháin dhaonna ar ardchaighdeán agus roimh cheartúcháin trí pull request (iarratas tarraingthe). Tá gá ar leith le hathbhreithniú ón gcainteoir dúchais. Má bhíonn débhríocht ann, féach ar [an mbunleagan Béarla](../../PRINCIPLES.md); ní athraíonn an t-aistriúchán an caighdeán.
 
 1. Uilíocht de réir réamhshocraithe, seachas de bharr foráil shainráite amháin.
 2. Neamhspleáchas ar chórais oibriúcháin, timpeallachtaí deisce, bainisteoirí fuinneog, modhanna ionchuir, gléasanna agus prótacail chumarsáide.
@@ -19,9 +19,9 @@
 
 Ní ghlactar le córas a cheil eolas ar an úsáideoir mar chóras a thacaíonn leis an gcaighdeán seo.
 
-An bunleagan Bulgáirise a ceadaíodh:
+Téacs tagartha i mBéarla:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Prionsabal an chomhcheoil dhinimiciúil
 

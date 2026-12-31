@@ -1,6 +1,6 @@
 # Univerzální interoperabilita interakce (UII)
 
-**Strojový překlad vytvořený pomocí AI — bez nezávislého ověření.** Kvalitní lidské překlady a opravy jsou vítány prostřednictvím pull requestu. V případě nejasností se řiďte anglickým originálem; překlad standard nemění.
+**Strojový překlad vytvořený pomocí AI — bez nezávislého ověření.** Kvalitní lidské překlady a opravy jsou vítány prostřednictvím pull requestu. V případě nejasností se řiďte [anglickým originálem](../../README.md); překlad standard nemění.
 
 Verze 0.2.0 — 2026-12-12
 

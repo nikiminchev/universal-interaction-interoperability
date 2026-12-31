@@ -1,6 +1,6 @@
 # Principi architetturali
 
-**Traduzione automatica mediante IA — non verificata in modo indipendente.** Ogni traduzione umana di qualità o correzione è benvenuta tramite pull request. In caso di ambiguità, consultare l’originale inglese; la traduzione non modifica lo standard.
+**Traduzione automatica mediante IA — non verificata in modo indipendente.** Ogni traduzione umana di qualità o correzione è benvenuta tramite pull request. In caso di ambiguità, consultare [l’originale inglese](../../PRINCIPLES.md); la traduzione non modifica lo standard.
 
 1. Universalità per impostazione predefinita, anziché mediante previsione esplicita.
 2. Indipendenza da sistemi operativi, ambienti desktop, gestori di finestre, metodi di immissione, dispositivi e protocolli di comunicazione.
@@ -19,9 +19,9 @@
 
 Un sistema che ha nascosto conoscenze all'utente non è riconosciuto come sistema che supporta questo standard.
 
-Formulazione originale bulgara approvata:
+Testo di riferimento in inglese:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Principio dell'armonia dinamica
 

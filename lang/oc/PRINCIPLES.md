@@ -19,9 +19,9 @@
 
 Un sistèma qu'a amagat de coneissenças a l'utilizaire es pas acceptat coma compatible amb aqueste estandard.
 
-Formulacion originala aprovada en bulgar:
+Tèxte de referéncia en anglés:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Principi de l'armonia dinamica
 

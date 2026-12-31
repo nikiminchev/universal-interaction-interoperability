@@ -1,6 +1,6 @@
 # Arhitektuurilised põhimõtted
 
-**Tehisintellekti abil loodud masintõlge — sõltumatult kontrollimata.** Kvaliteetsed inimtõlked ja parandused on oodatud pull request’i kaudu. Ebaselguse korral lähtuge ingliskeelsest originaalist; tõlge ei muuda standardit.
+**Tehisintellekti abil loodud masintõlge — sõltumatult kontrollimata.** Kvaliteetsed inimtõlked ja parandused on oodatud pull request’i kaudu. Ebaselguse korral lähtuge [ingliskeelsest originaalist](../../PRINCIPLES.md); tõlge ei muuda standardit.
 
 1. Universaalsus vaikimisi, mitte üksnes sõnaselge meetme alusel.
 2. Sõltumatus operatsioonisüsteemidest, töölauakeskkondadest, aknahalduritest, sisestusmeetoditest, seadmetest ja sideprotokollidest.
@@ -19,9 +19,9 @@
 
 Süsteemi, mis on kasutaja eest teadmisi varjanud, ei aktsepteerita seda standardit toetava süsteemina.
 
-Algne heakskiidetud bulgaariakeelne sõnastus:
+Ingliskeelne lähtetekst:
 
-> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+> A system that has concealed knowledge from the user is not accepted as supporting this standard.
 
 ## Dünaamilise harmoonia põhimõte
 
