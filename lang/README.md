@@ -51,7 +51,12 @@ Translations of Universal Interaction Interoperability (UII) are published incre
 | বাংলা (bn) | [README](bn/README.md) | [PRINCIPLES](bn/PRINCIPLES.md) | Draft — review pending |
 | தமிழ் (ta) | [README](ta/README.md) | [PRINCIPLES](ta/PRINCIPLES.md) | Draft — review pending |
 | తెలుగు (te) | [README](te/README.md) | [PRINCIPLES](te/PRINCIPLES.md) | Draft — review pending |
+| मराठी (mr) | [README](mr/README.md) | [PRINCIPLES](mr/PRINCIPLES.md) | Draft — review pending |
+| اردو (ur) | [README](ur/README.md) | [PRINCIPLES](ur/PRINCIPLES.md) | Draft — review pending |
+| ગુજરાતી (gu) | [README](gu/README.md) | [PRINCIPLES](gu/PRINCIPLES.md) | Draft — review pending |
+| ಕನ್ನಡ (kn) | [README](kn/README.md) | [PRINCIPLES](kn/PRINCIPLES.md) | Draft — review pending |
+| മലയാളം (ml) | [README](ml/README.md) | [PRINCIPLES](ml/PRINCIPLES.md) | Draft — review pending |
 
-Forty-six translated language versions are published in total (47/134 languages including the English source). Together with the English source, README.md and PRINCIPLES.md are available in all 24 official languages of the European Union and in Belarusian, Catalan, Basque, Galician, Welsh, Scottish Gaelic, Breton, Occitan, West Frisian, Low German, Upper Sorbian, Lower Sorbian, Kashubian, Russian, Ukrainian, Turkish, Serbian, Albanian, Luxembourgish, Hindi, Bengali, Tamil and Telugu. Additional languages are welcome. Where translated documentation is not available, refer to the English source.
+Fifty-one translated language versions are published in total (52/134 languages including the English source). Together with the English source, README.md and PRINCIPLES.md are available in all 24 official languages of the European Union and in Belarusian, Catalan, Basque, Galician, Welsh, Scottish Gaelic, Breton, Occitan, West Frisian, Low German, Upper Sorbian, Lower Sorbian, Kashubian, Russian, Ukrainian, Turkish, Serbian, Albanian, Luxembourgish, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada and Malayalam. Additional languages are welcome. Where translated documentation is not available, refer to the English source.
 
 Please submit pull requests for translation corrections, ambiguity, or recurring systemic interaction problems. Distinguish observation from verified cause and proposal from approved standard.
