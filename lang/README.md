@@ -1,6 +1,8 @@
+[Other Languages](../Other%20Languages.md)
+
 # UII — Languages
 
-Translations of Universal Interaction Interoperability (UII) are published incrementally. The English source remains the reference for normative wording and status. Translations are machine translations generated with AI, pending independent linguistic and technical review; publication does not constitute approval of a new standard. Each translated file carries its own notice. High-quality human translations and corrections in any language are welcome via pull request.
+Translations of Universal Interaction Interoperability (UII) are published incrementally. The English source remains the reference for normative wording and status. Translations are machine translations generated with AI, pending independent linguistic and technical review; publication does not constitute approval of a new standard. Each translated file carries its own notice. High-quality human translations and corrections in any language are welcome via pull request or [email submission](../Other%20Languages.md).
 
 | Language | Overview | Principles | Status |
 |---|---|---|---|
@@ -92,7 +94,62 @@ Translations of Universal Interaction Interoperability (UII) are published incre
 | Башҡортса (ba) | [README](ba/README.md) | [PRINCIPLES](ba/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
 | Ślōnskŏ gŏdka (szl) | [README](szl/README.md) | [PRINCIPLES](szl/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
 | Русиньскый — пряшівскый варіант (rue) | [README](rue/README.md) | [PRINCIPLES](rue/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| डोगरी (doi) | [README](doi/README.md) | [PRINCIPLES](doi/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Kabuverdianu — Santiago (kea) | [README](kea/README.md) | [PRINCIPLES](kea/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Davvisámegiella (se) | [README](se/README.md) | [PRINCIPLES](se/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Taqbaylit (kab) | [README](kab/README.md) | [PRINCIPLES](kab/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Urin Qhichwa (qu) | [README](qu/README.md) | [PRINCIPLES](qu/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Aymar aru (ay) | [README](ay/README.md) | [PRINCIPLES](ay/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Wolof (wo) | [README](wo/README.md) | [PRINCIPLES](wo/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| བོད་ཡིག (bo) | [README](bo/README.md) | [PRINCIPLES](bo/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Чӑвашла (cv) | [README](cv/README.md) | [PRINCIPLES](cv/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Тыва дыл (tyv) | [README](tyv/README.md) | [PRINCIPLES](tyv/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Буряад хэлэн (bua) | [README](bua/README.md) | [PRINCIPLES](bua/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Karjalan kieli (krl) | [README](krl/README.md) | [PRINCIPLES](krl/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Ногай тили (nog) | [README](nog/README.md) | [PRINCIPLES](nog/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Къумукъ тил (kum) | [README](kum/README.md) | [PRINCIPLES](kum/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Къарачай-Малкъар тил (krc) | [README](krc/README.md) | [PRINCIPLES](krc/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Алтай тил (alt) | [README](alt/README.md) | [PRINCIPLES](alt/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Хакас тілі (kjh) | [README](kjh/README.md) | [PRINCIPLES](kjh/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Саха тыла (sah) | [README](sah/README.md) | [PRINCIPLES](sah/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| کٲشُر (ks) | [README](ks/README.md) | [PRINCIPLES](ks/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| बर’ (brx) | [README](brx/README.md) | [PRINCIPLES](brx/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Fulfulde (ff) | [README](ff/README.md) | [PRINCIPLES](ff/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Удмурт кыл (udm) | [README](udm/README.md) | [PRINCIPLES](udm/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Коми кыв (kv) | [README](kv/README.md) | [PRINCIPLES](kv/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Meiteilon / ꯃꯤꯇꯩꯂꯣꯟ (mni) | [README](mni/README.md) | [PRINCIPLES](mni/PRINCIPLES.md) | Draft — Romanized Meitei; native-speaker review particularly needed |
+| Хальмг келн (xal) | [README](xal/README.md) | [PRINCIPLES](xal/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| ⵜⴰⵎⴰⵣⵉⵖⵜ (zgh) | [README](zgh/README.md) | [PRINCIPLES](zgh/PRINCIPLES.md) | Draft — Standard Moroccan Tamazight, Tifinagh; native-speaker review particularly needed |
+| Марий йылме (mhr) | [README](mhr/README.md) | [PRINCIPLES](mhr/PRINCIPLES.md) | Draft — Meadow Mari; native-speaker review particularly needed |
+| Vepsän kel’ (vep) | [README](vep/README.md) | [PRINCIPLES](vep/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Эрзянь кель (myv) | [README](myv/README.md) | [PRINCIPLES](myv/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Нохчийн мотт (ce) | [README](ce/README.md) | [PRINCIPLES](ce/PRINCIPLES.md) | Draft — native-speaker review particularly needed |
+| Ирон æвзаг (os) | [README](os/README.md) | [PRINCIPLES](os/PRINCIPLES.md) | Draft — Google Translate-assisted; native-speaker review particularly needed |
+| МагӀарул мацӀ (av) | [README](av/README.md) | [PRINCIPLES](av/PRINCIPLES.md) | Draft — Google Translate-assisted; native-speaker review particularly needed |
+| ᱥᱟᱱᱛᱟᱲᱤ (sat) | [README](sat/README.md) | [PRINCIPLES](sat/PRINCIPLES.md) | Draft — Ol Chiki, Google Translate-assisted; native-speaker review particularly needed |
 
-Eighty-seven translated language versions are published in total (88/134 languages including the English source). Together with the English source, README.md and PRINCIPLES.md are available in all 24 official languages of the European Union and in Belarusian, Catalan, Basque, Galician, Welsh, Scottish Gaelic, Breton, Occitan, West Frisian, Low German, Upper Sorbian, Lower Sorbian, Kashubian, Russian, Ukrainian, Turkish, Serbian, Albanian, Luxembourgish, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada, Malayalam, Punjabi, Odia, Assamese, Nepali, Sanskrit, Sindhi, Maithili, Konkani, Arabic, Swahili, Afrikaans, Korean, Vietnamese, Khmer, Thai, Pashto, Persian, Kurdish (Kurmanji), Hebrew, Tatar, Turkmen, Uzbek, Kazakh, Mongolian, Chinese, Uyghur, Japanese, Filipino/Tagalog, Cebuano, Malay, Romansh, Zulu, Xhosa, Bashkir, Silesian and Rusyn (Prešov variety). Additional languages are welcome. Where translated documentation is not available, refer to the English source.
+One hundred and twenty translated language versions are published in total (121/134 languages including the English source). Together with the English source, README.md and PRINCIPLES.md are available in all 24 official languages of the European Union and in Belarusian, Catalan, Basque, Galician, Welsh, Scottish Gaelic, Breton, Occitan, West Frisian, Low German, Upper Sorbian, Lower Sorbian, Kashubian, Russian, Ukrainian, Turkish, Serbian, Albanian, Luxembourgish, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada, Malayalam, Punjabi, Odia, Assamese, Nepali, Sanskrit, Sindhi, Maithili, Konkani, Arabic, Swahili, Afrikaans, Korean, Vietnamese, Khmer, Thai, Pashto, Persian, Kurdish (Kurmanji), Hebrew, Tatar, Turkmen, Uzbek, Kazakh, Mongolian, Chinese, Uyghur, Japanese, Filipino/Tagalog, Cebuano, Malay, Romansh, Zulu, Xhosa, Bashkir, Silesian, Rusyn (Prešov variety), Dogri, Cape Verdean Creole (Santiago variety), Northern Sami, Kabyle, Southern Quechua, Aymara, Wolof, Tibetan, Chuvash, Tuvan, Buryat, Karelian, Nogai, Kumyk, Karachay-Balkar, Altai, Khakas, Sakha (Yakut), Kashmiri, Bodo, Fulfulde, Udmurt, Komi, Meitei (Manipuri; Romanized draft), Kalmyk, Standard Moroccan Tamazight (Tifinagh), Meadow Mari, Veps, Erzya, Chechen, Ossetian, Avar and Santali (Ol Chiki). Additional languages are welcome. Where translated documentation is not available, refer to the English source.
+
+## Languages awaiting translation
+
+The following 13 languages are part of the initial target list of 134 and do not yet have a published UII translation pair. They are **not included** in the published-language count. Please use the English reference until a translation is available.
+
+| Language | Status | How to contribute |
+|---|---|---|
+| Adyghe (ady) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+| Mapudungun (Mapuzungun) (arn) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+| Bribri (bzd) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+| Dargwa (dar) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+| Wayuunaiki (Wayuu) (guc) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+| Ingush (inh) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+| Kabardian (kbd) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+| Lak (lbe) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+| Lezgian (lez) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+| Moksha (mdf) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+| Miskito (miq) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+| Nasa Yuwe (pbb) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+| Tabasaran (tab) | Translation awaited | [Submit a translation](../Other%20Languages.md) |
+
+Languages outside the initial target list are equally welcome: [Other Languages — invitation to translators](../Other%20Languages.md).
 
 Please submit pull requests for translation corrections, ambiguity, or recurring systemic interaction problems. Distinguish observation from verified cause and proposal from approved standard.

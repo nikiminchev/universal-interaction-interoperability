@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Interoperabilidade universal da interacción (UII)
 
 **Tradución automática con axuda da IA — pendente de revisión lingüística e técnica independente.** Calquera tradución humana de calidade ou corrección é benvida mediante unha pull request. En caso de dúbida, consulte o [orixinal en inglés](../../README.md); esta tradución non modifica a especificación.

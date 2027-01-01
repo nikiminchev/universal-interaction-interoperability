@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Oʻzaro aloqa vositalarining barcha sharoitlarda birgalikda ishlay olish qobiliyati (UII)
 
 **Bu matn sunʼiy intellekt (AI) yordamida avtomatik tarjima qilingan. Tarjima hali til va texnik mazmun jihatidan mustaqil tekshiruvdan oʻtmagan.** Insonlar tayyorlagan sifatli tarjimalar va tuzatishlarni pull request orqali yuborishingizni mamnuniyat bilan kutamiz. Tafovut boʻlsa, [ingliz tilidagi asl matn](../../README.md) asos qilib olinadi. Ushbu tarjima texnik spetsifikatsiyani oʻzgartirmaydi.

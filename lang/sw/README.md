@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Uwezo wa njia za mwingiliano kufanya kazi pamoja katika hali zote (UII)
 
 **Hii ni tafsiri ya mashine iliyotayarishwa kwa msaada wa akili bandia (AI). Bado haijapitiwa na wakaguzi huru wa lugha na masuala ya kiufundi.** Tunakaribisha tafsiri bora za binadamu na masahihisho kupitia pull request. Kukitokea tofauti, rejea [matini asili ya Kiingereza](../../README.md). Tafsiri hii haibadili ubainishaji wa kiufundi.

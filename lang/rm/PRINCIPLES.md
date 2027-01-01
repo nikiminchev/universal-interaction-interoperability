@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Princips architectonics
 
 **Translaziun automatica cun agid da l'IA — ina verificaziun linguistica e tecnica independenta manca anc.** Translaziuns umanas da buna qualitad e correcturas èn bainvegnidas via pull request. En cas da dubi consultai l'[original englais](../../PRINCIPLES.md); questa translaziun na mida betg la specificaziun.

@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Az interakció univerzális interoperabilitása (UII)
 
 **Mesterséges intelligenciával készült gépi fordítás — független ellenőrzés nélkül.** A jó minőségű emberi fordításokat és javításokat pull request formájában szívesen fogadjuk. Kétértelműség esetén [az angol eredeti szöveg](../../README.md) az irányadó; a fordítás nem módosítja a szabványt.

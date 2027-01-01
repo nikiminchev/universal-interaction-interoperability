@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Universelle Interoperabilität der Interaktion (UII)
 
 **Maschinelle Übersetzung mit KI — nicht unabhängig geprüft.** Jede hochwertige menschliche Übersetzung oder Korrektur ist per Pull Request willkommen. Bei Unklarheiten ist [das englische Original](../../README.md) heranzuziehen; die Übersetzung ändert den Standard nicht.

@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Architektūriniai principai
 
 **Dirbtinio intelekto (DI) sukurtas mašininis vertimas — nepriklausomai nepatikrintas.** Kokybiški žmonių vertimai ir pataisymai laukiami pateikiant pull request. Kilus neaiškumų, vadovaukitės [anglišku originalu](../../PRINCIPLES.md); vertimas standarto nekeičia.

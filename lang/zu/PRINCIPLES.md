@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Izimiso zokwakhiwa kohlelo
 
 **Ukuhumusha ngomshini ngosizo lwe-AI — kusalindwe ukuhlolwa okuzimele kolimi nobuchwepheshe.** Ukuhumusha okuhle okwenziwe ngabantu nokulungisa amaphutha kwamukelekile nge-pull request. Uma kunokungacaci, bheka [umbhalo wokuqala wesiNgisi](../../PRINCIPLES.md); lokhu kuhumusha akushintshi imininingwane yesimiso.

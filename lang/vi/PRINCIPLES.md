@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Nguyên tắc kiến trúc
 
 **Đây là bản dịch máy có sự hỗ trợ của AI, chưa được thẩm định độc lập về ngôn ngữ và kỹ thuật.** Chúng tôi hoan nghênh các bản dịch chất lượng do con người thực hiện và các đề xuất sửa lỗi gửi qua pull request. Nếu có khác biệt, hãy lấy [bản gốc tiếng Anh](../../PRINCIPLES.md) làm chuẩn. Bản dịch này không làm thay đổi đặc tả.

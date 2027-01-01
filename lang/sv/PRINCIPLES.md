@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Arkitekturprinciper
 
 **Maskinöversättning framtagen med hjälp av AI — inte oberoende granskad.** Mänskliga översättningar och rättelser av hög kvalitet välkomnas via en pull request. Vid oklarheter, se [det engelska originalet](../../PRINCIPLES.md); översättningen ändrar inte standarden.

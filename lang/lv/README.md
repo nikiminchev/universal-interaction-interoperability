@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Universālā mijiedarbības sadarbspēja (UII)
 
 **Ar mākslīgā intelekta palīdzību veikts mašīntulkojums — nav neatkarīgi pārbaudīts.** Kvalitatīvi cilvēku tulkojumi un labojumi ir gaidīti, iesniedzot pull request. Neskaidrību gadījumā izmantojiet [angļu valodas oriģinālu](../../README.md); tulkojums nemaina standartu.

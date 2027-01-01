@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Universalusis sąveikos suderinamumas (UII)
 
 **Dirbtinio intelekto (DI) sukurtas mašininis vertimas — nepriklausomai nepatikrintas.** Kokybiški žmonių vertimai ir pataisymai laukiami pateikiant pull request. Kilus neaiškumų, vadovaukitės [anglišku originalu](../../README.md); vertimas standarto nekeičia.

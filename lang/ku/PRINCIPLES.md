@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Prensîbên avahiya pergalê
 
 **Ev werger bi alîkariya hişmendiya çêkirî (AI) bi awayekî otomatîk hatiye kirin. Hê nirxandineke serbixwe ya zimanî û teknîkî nehatiye kirin.** Wergerên bi kalîte yên ku mirov bi xwe dikin û sererastkirin bi xêr tên. Hûn dikarin wan bi rêya pull request bişînin. Di rewşa nakokiyê de [metna resen a bi îngilîzî](../../PRINCIPLES.md) bingeh e. Ev werger taybetmendiyên teknîkî yên diyarkirî naguherîne.

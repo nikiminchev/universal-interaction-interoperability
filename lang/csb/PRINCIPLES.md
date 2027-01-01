@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Architektoniczné zasadë
 
 **Maszinowé dolmaczenié z pòmòcą sztëczny inteligencje (AI) — żdaje na niezależną jãzëkòwą i techniczną weryfikacjã.** Dobré dolmaczenia robioné przez lëdzy i pòprôwczi są witóné przez pull request. W przëtrôfkù dwielów zdrzë na [anielsczi òriginôł](../../PRINCIPLES.md); to dolmaczenié nie zmieniô specifikacje.

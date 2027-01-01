@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Architektoniczne pryncypia
 
 **Maszinowe przekłŏdanie przi pōmocy sztucznyj inteligyncyje — czekŏ na niyzależne sprawdzynie jynzykowe i techniczne.** Dobre przekłady ôd ludzi i poprawki sōm mile widziane bez pull request. Jak co niy ma jasne, ôbejzdrzij [angielski ôryginał](../../PRINCIPLES.md); tyn przekłŏd niy zmiyniŏ znaczynia sztandardu.

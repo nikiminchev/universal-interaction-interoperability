@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Parimet e arkitekturës
 
 **Përkthim automatik me ndihmën e inteligjencës artificiale (IA). Ende nuk i është nënshtruar një shqyrtimi të pavarur gjuhësor dhe teknik.** Mirëpresim përkthime cilësore të bëra nga njerëzit dhe korrigjime përmes një pull request. Në rast mospërputhjeje, përparësi ka [origjinali në anglisht](../../PRINCIPLES.md). Ky përkthim nuk e ndryshon specifikimin.

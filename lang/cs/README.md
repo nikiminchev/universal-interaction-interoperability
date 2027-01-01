@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Univerzální interoperabilita interakce (UII)
 
 **Strojový překlad vytvořený pomocí AI — bez nezávislého ověření.** Kvalitní lidské překlady a opravy jsou vítány prostřednictvím pull requestu. V případě nejasností se řiďte [anglickým originálem](../../README.md); překlad standard nemění.

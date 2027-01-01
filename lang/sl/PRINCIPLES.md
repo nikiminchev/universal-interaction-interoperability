@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Arhitekturna načela
 
 **Strojni prevod, izdelan s pomočjo umetne inteligence — brez neodvisnega preverjanja.** Kakovostni človeški prevodi in popravki so dobrodošli prek pull requesta. Ob nejasnostih glejte [angleški izvirnik](../../PRINCIPLES.md); prevod ne spreminja standarda.

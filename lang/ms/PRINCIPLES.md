@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Prinsip seni bina sistem
 
 **Terjemahan mesin ini dihasilkan dengan bantuan kecerdasan buatan (AI). Semakan bahasa dan teknikal oleh penilai bebas masih belum dijalankan.** Kami mengalu-alukan terjemahan bermutu oleh penterjemah manusia serta pembetulan melalui pull request. Jika terdapat perbezaan makna, [teks asal dalam bahasa Inggeris](../../PRINCIPLES.md) menjadi rujukan muktamad. Terjemahan ini tidak mengubah spesifikasi.

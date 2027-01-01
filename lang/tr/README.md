@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Etkileşimde Evrensel Birlikte Çalışabilirlik (UII)
 
 **Yapay zekâ destekli makine çevirisidir. Henüz bağımsız dil ve teknik incelemeden geçmemiştir.** İnsanların hazırladığı nitelikli çevirileri ve düzeltmeleri pull request yoluyla iletebilirsiniz. Anlam uyuşmazlığı durumunda [İngilizce özgün metin](../../README.md) esas alınır. Bu çeviri belirtimi değiştirmez.

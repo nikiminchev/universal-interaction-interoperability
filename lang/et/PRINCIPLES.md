@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Arhitektuurilised põhimõtted
 
 **Tehisintellekti abil loodud masintõlge — sõltumatult kontrollimata.** Kvaliteetsed inimtõlked ja parandused on oodatud pull request’i kaudu. Ebaselguse korral lähtuge [ingliskeelsest originaalist](../../PRINCIPLES.md); tõlge ei muuda standardit.

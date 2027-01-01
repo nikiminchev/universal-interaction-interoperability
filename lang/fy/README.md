@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Universele ynteroperabiliteit fan ynteraksje (UII)
 
 **Masine-oersetting mei help fan keunstmjittige yntelliginsje (AI) — ûnôfhinklike taalkundige en technyske hifking moat noch plakfine.** Goede minsklike oersettingen en ferbetterings binne wolkom fia in pull request. By twivel, rieplachtsje de [Ingelske boarnetekst](../../README.md); dizze oersetting feroaret de spesifikaasje net.
