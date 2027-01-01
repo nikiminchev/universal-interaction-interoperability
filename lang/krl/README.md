@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Yleini vuorovaikutuksen yhteistoimivuš (Universal Interaction Interoperability — UII)
 
 Versio 0.2.0 — 2026-12-12

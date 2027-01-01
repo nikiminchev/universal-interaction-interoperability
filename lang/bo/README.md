@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # ཀུན་ཁྱབ་ཕན་ཚུན་འབྲེལ་ལས་མཉམ་དུ་བྱེད་ནུས། (Universal Interaction Interoperability — UII)
 
 པར་གཞི། 0.2.0 — 2026-12-12

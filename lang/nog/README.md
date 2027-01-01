@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Баршага ортак бир-бири мен ис этув муьмкинлиги (Universal Interaction Interoperability — UII)
 
 Версия 0.2.0 — 2026-12-12

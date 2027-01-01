@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # गासैबो लोगोआव खामानि मावनो हानाय (Universal Interaction Interoperability — UII)
 
 बिसान 0.2.0 — 2026-12-12

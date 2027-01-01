@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Mga prinsipyo ng arkitektura
 
 **Awtomatikong isinalin ang tekstong ito sa tulong ng AI. Hindi pa ito nasusuri ng mga independiyenteng tagasuri sa wika at teknolohiya.** Malugod naming tinatanggap ang mahuhusay na salin ng mga tao at mga pagwawasto sa pamamagitan ng pull request. Kung may pagkakaiba sa kahulugan, ang [orihinal na teksto sa Ingles](../../PRINCIPLES.md) ang masusunod. Walang binabago ang saling ito sa espesipikasyon.

@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Архитектураялъул принципал
 
 Версия 0.2.0 — 2026-12-12

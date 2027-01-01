@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Пуриншӗн пӗр-пӗринпе ӗҫлеме пултарни (Universal Interaction Interoperability — UII)
 
 Верси 0.2.0 — 2026-12-12

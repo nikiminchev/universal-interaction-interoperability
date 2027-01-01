@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Interaktsiooni universaalne koostalitlusvõime (UII)
 
 **Tehisintellekti abil loodud masintõlge — sõltumatult kontrollimata.** Kvaliteetsed inimtõlked ja parandused on oodatud pull request’i kaudu. Ebaselguse korral lähtuge [ingliskeelsest originaalist](../../README.md); tõlge ei muuda standardit.

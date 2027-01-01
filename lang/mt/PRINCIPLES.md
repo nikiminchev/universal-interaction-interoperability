@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Prinċipji arkitettoniċi
 
 **Traduzzjoni awtomatika magħmula bl-għajnuna tal-intelliġenza artifiċjali — mingħajr verifika indipendenti.** Traduzzjonijiet umani ta’ kwalità għolja u korrezzjonijiet huma milqugħa permezz ta’ pull request. Hija meħtieġa b’mod partikolari reviżjoni minn kelliema nattivi. F’każ ta’ ambigwità, irreferi [għat-test oriġinali bl-Ingliż](../../PRINCIPLES.md); it-traduzzjoni ma tbiddilx l-istandard.

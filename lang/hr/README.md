@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Univerzalna interoperabilnost interakcije (UII)
 
 **Strojni prijevod izrađen uz pomoć umjetne inteligencije — bez neovisne provjere.** Kvalitetni ljudski prijevodi i ispravci dobrodošli su putem pull requesta. U slučaju nejasnoća pogledajte [engleski izvornik](../../README.md); prijevod ne mijenja standard.

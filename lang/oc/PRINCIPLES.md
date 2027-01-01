@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Principis arquitecturals
 
 **Traduccion automatica amb l'ajuda de l'intelligéncia artificiala (IA) — en espèra d'una revision lingüistica e tecnica independenta.** Tota traduccion umana de qualitat e tota correccion son planvengudas per una pull request. En cas de dobte, consultatz l'[original en anglés](../../PRINCIPLES.md); aquesta traduccion modifica pas l'especificacion.

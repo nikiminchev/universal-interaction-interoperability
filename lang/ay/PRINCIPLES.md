@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Arquitectura ukan principionakapa
 
 > Aka qillqatax AI yanapt'ampi makinan jaqukipatawa. Arut tuqita ukhamarak técnica tuqita jan maynir atinisiri uñakipäwix janiw utjkiti. Inglés arun nayrïr qillqataw amuyt'añatakix wakisi. Jaqinakan suma jaqukipatanakapa ukat chiqanchäwinakapa pull request tuqi katuqañ munapxta.

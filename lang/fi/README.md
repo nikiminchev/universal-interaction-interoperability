@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Vuorovaikutuksen universaali yhteentoimivuus (UII)
 
 **Tekoälyn avulla tuotettu konekäännös — ei riippumattomasti tarkastettu.** Laadukkaat ihmisten tekemät käännökset ja korjaukset ovat tervetulleita pull requestin kautta. Epäselvissä tapauksissa katso [englanninkielistä alkuperäistekstiä](../../README.md); käännös ei muuta standardia.

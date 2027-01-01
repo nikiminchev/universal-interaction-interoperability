@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Universele interoperabiliteit van interactie (UII)
 
 **Machinevertaling met AI — niet onafhankelijk gecontroleerd.** Elke hoogwaardige menselijke vertaling of correctie is welkom via een pull request. Raadpleeg bij onduidelijkheid [het Engelse origineel](../../README.md); de vertaling wijzigt de standaard niet.

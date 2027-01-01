@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Taqinitaki maynit maynikam irnaqañ yatiña (Universal Interaction Interoperability — UII)
 
 Versión 0.2.0 — 2026-12-12

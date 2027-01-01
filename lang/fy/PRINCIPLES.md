@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Arsjitektoanyske begjinsels
 
 **Masine-oersetting mei help fan keunstmjittige yntelliginsje (AI) — ûnôfhinklike taalkundige en technyske hifking moat noch plakfine.** Goede minsklike oersettingen en ferbetterings binne wolkom fia in pull request. By twivel, rieplachtsje de [Ingelske boarnetekst](../../PRINCIPLES.md); dizze oersetting feroaret de spesifikaasje net.

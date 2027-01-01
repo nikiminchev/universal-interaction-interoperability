@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Arkitektuvrralaš prinsihpat
 
 > Dát lea AI veahkiin dahkkon mašiidnajorgalus. Dan ii leat vel sorjjasmeahttumit dárkkistuvvon gielalaččat iige teknihkalaččat. Eŋgelasgielat álgoteaksta lea vuođđun. Olbmuid buori jorgalusaid ja divvumiid váldit mielde pull request bokte.

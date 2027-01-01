@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Elkarreraginaren elkarreragingarritasun unibertsala (UII)
 
 **Adimen artifizialaren (AA) bidezko itzulpen automatikoa — hizkuntza- eta teknika-arloko berrikuspen independentea egiteke.** Kalitatezko giza itzulpenak eta zuzenketak ongi etorriak dira pull request bidez. Zalantzarik izanez gero, jo [ingelesezko jatorrizkora](../../README.md); itzulpen honek ez du zehaztapena aldatzen.

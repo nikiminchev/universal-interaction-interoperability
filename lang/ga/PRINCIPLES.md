@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Prionsabail ailtireachta
 
 **Meaisínaistriúchán arna dhéanamh le cabhair na hintleachta saorga — gan fíorú neamhspleách.** Cuirtear fáilte roimh aistriúcháin dhaonna ar ardchaighdeán agus roimh cheartúcháin trí pull request (iarratas tarraingthe). Tá gá ar leith le hathbhreithniú ón gcainteoir dúchais. Má bhíonn débhríocht ann, féach ar [an mbunleagan Béarla](../../PRINCIPLES.md); ní athraíonn an t-aistriúchán an caighdeán.

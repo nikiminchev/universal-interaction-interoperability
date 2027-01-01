@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Kanuni za usanifu wa mfumo
 
 **Hii ni tafsiri ya mashine iliyotayarishwa kwa msaada wa akili bandia (AI). Bado haijapitiwa na wakaguzi huru wa lugha na masuala ya kiufundi.** Tunakaribisha tafsiri bora za binadamu na masahihisho kupitia pull request. Kukitokea tofauti, rejea [matini asili ya Kiingereza](../../PRINCIPLES.md). Tafsiri hii haibadili ubainishaji wa kiufundi.

@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Principi architetturali
 
 **Traduzione automatica mediante IA — non verificata in modo indipendente.** Ogni traduzione umana di qualità o correzione è benvenuta tramite pull request. In caso di ambiguità, consultare [l’originale inglese](../../PRINCIPLES.md); la traduzione non modifica lo standard.

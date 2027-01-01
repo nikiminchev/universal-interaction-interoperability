@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Katakos sa mga pamaagi sa interaksiyon nga molihok nga magkauyon sa tanang kahimtang (UII)
 
 **Awtomatikong gihubad kini sa tabang sa AI. Wala pa kini masusi sa mga independenteng tigsusi sa pinulongan ug sa teknikal nga sulod.** Dawaton namo ang maayong mga hubad nga gihimo sa mga tawo ug ang mga pagtul-id pinaagi sa pull request. Kon adunay kalainan sa kahulogan, ang [orihinal nga teksto sa Iningles](../../README.md) maoy sundon. Walay giusab kining hubara sa teknikal nga espesipikasyon.

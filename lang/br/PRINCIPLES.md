@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Pennaennoù ar savouriezh
 
 **Troidigezh emgefre gant skoazell an naouegezh artifisiel (NA) — war c'hortoz ur gwiriadur yezhel ha teknikel dizalc'h.** Degemeret mat e vez an troidigezhioù a galite graet gant tud hag ar reizhadurioù dre ur pull request. Ma'z eus un douetañs, sellit ouzh an [destenn orin e saozneg](../../PRINCIPLES.md); ne cheñch ket an droidigezh-mañ ar spisaadur.

@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Universell interoperabilitet för interaktion (UII)
 
 **Maskinöversättning framtagen med hjälp av AI — inte oberoende granskad.** Mänskliga översättningar och rättelser av hög kvalitet välkomnas via en pull request. Vid oklarheter, se [det engelska originalet](../../README.md); översättningen ändrar inte standarden.

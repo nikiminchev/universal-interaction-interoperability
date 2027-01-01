@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # 交互方式的通用互操作性（UII）
 
 **本译文由人工智能辅助机器翻译生成，尚未经过独立的语言和技术审校。** 欢迎通过拉取请求（pull request）提交优质人工译文或修订建议。如有出入，以[英文原文](../../README.md)为准。本译文不改变规范的内容。

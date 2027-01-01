@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Egwyddorion pensaernïol
 
 **Cyfieithiad peirianyddol gyda chymorth deallusrwydd artiffisial (DA) — yn aros am adolygiad ieithyddol a thechnegol annibynnol.** Croesewir cyfieithiadau dynol o ansawdd uchel a chywiriadau drwy pull request. Os oes amheuaeth, cyfeiriwch at y [testun Saesneg gwreiddiol](../../PRINCIPLES.md); nid yw'r cyfieithiad hwn yn newid y fanyleb.

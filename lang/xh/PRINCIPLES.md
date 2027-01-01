@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Imigaqo yolwakhiwo lwenkqubo
 
 **Uguqulelo olwenziwe ngomatshini ngoncedo lwe-AI — kusalindwe uphononongo oluzimeleyo lolwimi nobugcisa.** Iinguqulelo ezisemgangathweni ezenziwe ngabantu nezilungiso zamkelekile nge-pull request. Ukuba kukho ukungacaci, jonga [umbhalo wokuqala wesiNgesi](../../PRINCIPLES.md); olu guqulelo aluyitshintshi inkcazelo yomgangatho.

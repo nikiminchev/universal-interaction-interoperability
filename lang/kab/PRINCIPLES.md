@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Ilugan n tɣessa
 
 > D tasuqilt s tmacint s tallelt n AI. Ur tettwasenqed ara s wudem ilelli deg tutlayt neɣ deg teknikt. Aḍris aɣbalu s teglizit d aɣbalu i tɣuri. Ansuf s tsuqilin d useɣti sɣur yimdanen s pull request.

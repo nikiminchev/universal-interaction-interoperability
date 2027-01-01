@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Architektonické principy
 
 **Strojový překlad vytvořený pomocí AI — bez nezávislého ověření.** Kvalitní lidské překlady a opravy jsou vítány prostřednictvím pull requestu. V případě nejasností se řiďte [anglickým originálem](../../PRINCIPLES.md); překlad standard nemění.

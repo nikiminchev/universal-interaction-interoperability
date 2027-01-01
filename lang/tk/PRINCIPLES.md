@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Ulgamyň arhitekturasynyň ýörelgeleri
 
 **Bu tekst emeli aňyň (AI) kömegi bilen awtomatik terjime edildi. Terjime dil we tehniki mazmun taýdan entek garaşsyz barlagdan geçmedi.** Adamlaryň taýýarlan ýokary hilli terjimelerini we düzedişlerini pull request arkaly ibermegiňizi goldaýarys. Tapawut ýüze çyksa, [iňlis dilindäki asyl tekste](../../PRINCIPLES.md) esaslanyň. Bu terjime tehniki talaplary üýtgetmeýär.

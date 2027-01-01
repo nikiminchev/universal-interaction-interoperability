@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Mën a doxandoo ci jokkoo ngir ñépp (Universal Interaction Interoperability — UII)
 
 Sumb 0.2.0 — 2026-12-12

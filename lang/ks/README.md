@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # اکھ اکھِ سۭتۍ کٲم کرنٕچ ہمہ گیر صلاحیت (Universal Interaction Interoperability — UII)
 
 ورژن 0.2.0 — 2026-12-12

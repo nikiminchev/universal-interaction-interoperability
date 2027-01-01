@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Uniwersalna interoperacyjność interakcji (UII)
 
 **Tłumaczenie maszynowe z wykorzystaniem AI — bez niezależnej weryfikacji.** Każde wysokiej jakości tłumaczenie wykonane przez człowieka lub poprawka są mile widziane w formie pull request. W razie niejasności należy odwołać się do [angielskiego oryginału](../../README.md); tłumaczenie nie zmienia standardu.

@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Architektoniske zasady
 
 **Mašinowy přełožk z pomocu kumštneje inteligency (AI) — njewotwisne rěčne a techniske přepruwowanje hišće faluje.** Kwalitatiwne přełožki wot ludźi a korektury su přez pull request witane. W dwělach wobhladajće sej [jendźelski original](../../PRINCIPLES.md); tutón přełožk specifikaciju njeměnja.

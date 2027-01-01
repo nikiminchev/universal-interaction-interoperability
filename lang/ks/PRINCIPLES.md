@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # آرکیٹیکچُرٕک اصول
 
 ورژن 0.2.0 — 2026-12-12

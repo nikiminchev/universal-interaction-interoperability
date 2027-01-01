@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Prinsípiu di arkitetura
 
 > Es é un traduson mákina ku ajuda di AI, na kriolu di Santiagu. El inda ka pasa pa un rivizon linguístiku y tékniku indipendenti. Testu orijinal na inglês é referénsia. Nu ta resebe di bon grado traduson y koreson di kualidadi fetu pa pesoas, via pull request.

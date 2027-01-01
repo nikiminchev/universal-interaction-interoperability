@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Kakayahan ng mga paraan ng interaksiyon na gumana nang magkakasama sa lahat ng sitwasyon (UII)
 
 **Awtomatikong isinalin ang tekstong ito sa tulong ng AI. Hindi pa ito nasusuri ng mga independiyenteng tagasuri sa wika at teknolohiya.** Malugod naming tinatanggap ang mahuhusay na salin ng mga tao at mga pagwawasto sa pamamagitan ng pull request. Kung may pagkakaiba sa kahulugan, ang [orihinal na teksto sa Ingles](../../README.md) ang masusunod. Walang binabago ang saling ito sa espesipikasyon.

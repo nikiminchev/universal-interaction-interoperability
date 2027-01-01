@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Universelle Interoperabilität vun Interakschoon (UII)
 
 **Maschinelle Översetten mit Hülp vun künstlicher Intelligenz (KI) — en unafhängig spraaklich un technisch Överpröven steiht noch ut.** Gode Översetten vun Minschen un Korrekturen sünd över en pull request willkamen. Bi Twiefel kiek in den [engelschen Originaltext](../../README.md); disse Översetten ännert de Spezifikatschoon nich.

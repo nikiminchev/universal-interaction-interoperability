@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Mimari ilkeler
 
 **Yapay zekâ destekli makine çevirisidir. Henüz bağımsız dil ve teknik incelemeden geçmemiştir.** İnsanların hazırladığı nitelikli çevirileri ve düzeltmeleri pull request yoluyla iletebilirsiniz. Anlam uyuşmazlığı durumunda [İngilizce özgün metin](../../PRINCIPLES.md) esas alınır. Bu çeviri belirtimi değiştirmez.

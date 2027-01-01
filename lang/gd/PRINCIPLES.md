@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Prionnsabalan ailtireil
 
 **Eadar-theangachadh inneil le taic bho thuigse fuadain (TF) — a' feitheamh ri lèirmheas cànanach agus teicnigeach neo-eisimeileach.** Tha fàilte air eadar-theangachaidhean daonna de dheagh chàileachd agus air ceartachaidhean tro pull request. Ma tha teagamh ann, thoir sùil air an [teacsa tùsail sa Bheurla](../../PRINCIPLES.md); chan eil an t-eadar-theangachadh seo ag atharrachadh an t-sònrachaidh.

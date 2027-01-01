@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Architektoniske zasady
 
 **Mašinski pśełožk z pomocu kumštneje inteligence (AI) — njewótwisne rěcne a techniske pśeglědanje felujo hyšći.** Kwalitatiwne pśełožki wót luźi a korektury su pśez pull request witane. Jolic maśo dwěle, glědajśo do [engelskego originala](../../PRINCIPLES.md); toś ten pśełožk specifikaciju njezměnja.

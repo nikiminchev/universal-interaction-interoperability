@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Бастыразына келишкен кожо иштеер арга (Universal Interaction Interoperability — UII)
 
 Версия 0.2.0 — 2026-12-12

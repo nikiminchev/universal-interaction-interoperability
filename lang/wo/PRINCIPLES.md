@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Njàngale yu tabaxu sistem bi
 
 > Tekki bii, masin moo ko def ak ndimbalug AI. Ñu xoolaatagu ko ci anam wu moom boppam ci wàllu làkk walla ci wàllu xarala. Mbind mi njëkk ci làkku angale mooy mbind mi ñuy aju ci. Ñu ngi xaar tekki yu baax ak jubbanti yu nit ñi def ci pull request.

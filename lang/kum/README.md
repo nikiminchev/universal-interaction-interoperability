@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Бары да бир-бири булан ишлеп болув (Universal Interaction Interoperability — UII)
 
 Версия 0.2.0 — 2026-12-12

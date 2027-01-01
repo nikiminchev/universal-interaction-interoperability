@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Prinzipie vun der Architektur
 
 **Maschinell Iwwersetzung mat Hëllef vu kënschtlecher Intelligenz (KI). Eng onofhängeg sproochlech an technesch Iwwerpréiwung steet nach aus.** Gutt Iwwersetzunge vu Mënschen a Korrekture si per pull request wëllkomm. Am Zweiwelsfall ass den [engleschen Originaltext](../../PRINCIPLES.md) ausschlaggebend. Dës Iwwersetzung ännert näischt un der Spezifikatioun.

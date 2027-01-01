@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Arkkitehtuuriperiaatteet
 
 **Tekoälyn avulla tuotettu konekäännös — ei riippumattomasti tarkastettu.** Laadukkaat ihmisten tekemät käännökset ja korjaukset ovat tervetulleita pull requestin kautta. Epäselvissä tapauksissa katso [englanninkielistä alkuperäistekstiä](../../PRINCIPLES.md); käännös ei muuta standardia.

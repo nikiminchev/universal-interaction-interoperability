@@ -1,3 +1,5 @@
+[Other Languages](../../Other%20Languages.md) · [Languages](../README.md)
+
 # Arquitectura nisqapa principiokuna
 
 > Kayqa AI yanapawan makinapa tikrasqan qillqam, Urin Qhichwa simipi. Simita hinallataq tecnología nisqata mana sapanchasqa qhawapaywanraq qhawarisqachu. Inglis simipi qallariy qillqam t'ikraypaq qhawana. Runakunapa allin tikrasqankuta, allichasqankutapas pull request nisqawan chaskiyta munanchik.
